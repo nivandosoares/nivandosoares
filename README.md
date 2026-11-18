@@ -15,4 +15,4 @@ Sou desenvolvedor full-stack com interesse em administração de sistemas Linux/
 
 Meu trabalho nesses projetos passa por **TypeScript e JavaScript** na web, **Python** para automação e análise, e **C** em experimentos de sistemas.
 
-[Site pessoal](http://nivando.dev/) · [Portfólio em código](https://github.com/nivandosoares/my-portfolio)
+[Site pessoal](https://my-portfolio-dusky-beta-24.vercel.app/) · [Portfólio em código](https://github.com/nivandosoares/my-portfolio)
